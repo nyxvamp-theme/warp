@@ -1,0 +1,27 @@
+name: nyxvamp jhujuba
+accent: '#EEA2D4'          # Pink accent for UI elements
+cursor: '#EEA2D4'         # Bubblegum pink cursor
+background: '#392735'     # Mid-dark plum background
+foreground: '#EDD7E4'     # Soft pink-white foreground
+details: darker            # Indicates a dark theme
+
+terminal_colors:
+  normal:
+    black: '#392735'        # Mid-dark plum background
+    red: '#F2798F'          # Hot pink errors
+    green: '#A1E0AD'        # Green strings
+    yellow: '#F7BD8F'       # Peach warnings
+    blue: '#91C3F6'         # Blue functions
+    magenta: '#FDA293'      # Coral constants/symbols
+    cyan: '#83CEC8'         # Cyan hints
+    white: '#EDD7E4'        # Soft pink-white foreground
+
+  bright:
+    black: '#AB8EA7'        # Dim mauve comments
+    red: '#F2798F'          # Hot pink errors
+    green: '#A1E0AD'        # Green strings
+    yellow: '#F7BD8F'       # Peach warnings
+    blue: '#91C3F6'         # Blue functions
+    magenta: '#EEA2D4'      # Pink keywords
+    cyan: '#83CEC8'         # Cyan hints
+    white: '#C9C3F9'        # Lavender types
