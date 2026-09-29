@@ -12,12 +12,12 @@ terminal_colors:
     green: '#8FBF8F'        # muted green strings
     yellow: '#D5B880'       # muted yellow warnings
     blue: '#7FAFD7'         # muted blue functions
-    magenta: '#F28FAD'      # pink constants/symbols
+    magenta: '#D7BA7D'      # gold constants/symbols
     cyan: '#7BB5A8'         # muted cyan hints
     white: '#C0C0CE'        # slightly muted foreground
 
   bright:
-    black: '#2E2E30'        # dark gray selection
+    black: '#8682A0'        # dim gray comments
     red: '#D78284'          # muted red errors
     green: '#8FBF8F'        # muted green strings
     yellow: '#D5B880'       # muted yellow warnings
